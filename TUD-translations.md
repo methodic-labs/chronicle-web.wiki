@@ -33,7 +33,7 @@ In this approach, the user will create a new folder and add a `translation.json`
 ## Editing translation.json file
 Please note the following: 
 * The translation file has a `key:value` format. When editing, you should only provide translation for the `value` text. 
-For example, given this file snapshot:
+For example:
                    ![](https://user-images.githubusercontent.com/15723547/114108095-05f2f380-98db-11eb-86d4-357df4f9f5dc.png)
 
 Here you would only need to translate the lines: "Thank you for taking the time..." and "To get started, ..."
@@ -48,7 +48,7 @@ In the translated version, the first item will correspond to "Monday" and the la
 In this case, **{{time}}** will be replaced with the end time of the previously selected activity and should appear in your translated version.
 
 * In the event of a nested object, only translate the values that are on the right of the `:`
-Example:
+For example:
 ![](https://user-images.githubusercontent.com/15723547/114109745-8ff08b80-98de-11eb-9359-da2a4cf39f05.png)
 Here you would only need to translate "Attending school/childcare", "Napping/sleeping" etc
 
