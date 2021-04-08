@@ -5,7 +5,7 @@ In this approach, the user is provided with a link to the file that needs editin
 1. Open the provided url in a browser
 2. On the top toolbar, click on the **Edit** icon to edit file. 
 ![edit](https://user-images.githubusercontent.com/15723547/114099311-3e8ad100-98cb-11eb-93cd-455bc204ef6d.png)
-3. Go through the file line by line, replacing the text on the right of double colons with the matching translation.
+3. Go through the file line by line, replacing the text on the right of double colons with the appropriate translation.
 4. Once you have finished editing, scroll to the bottom of the page to save changes.
 ![commit](https://user-images.githubusercontent.com/15723547/114101277-29637180-98ce-11eb-86b4-a0ad147303d4.png)
 5. Select **create new branch** and enter the name of the branch. For example: `task-add-spanish-translations`
