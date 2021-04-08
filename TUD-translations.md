@@ -2,4 +2,6 @@ This page describes two approaches to updating the Time Use Diary tool to suppor
 
 ## Approach 1: Editing an existing JSON file
 In this approach, the user is provided with a link to the file that needs editing.
-1. Click on the "edit"  icon n
+1. Open the provided url in a browser
+2. On the top toolbar, click on the **Edit** icon. 
+
