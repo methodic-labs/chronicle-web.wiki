@@ -30,6 +30,21 @@ In this approach, the user will create a new folder and add a `translation.json`
 6. Paste the copied text to the new page edit window.
 7. Follow steps 3 - 7 in **Approach 1** above to provide the correct translations and create a pull request.
 
+## Editing translation.json file
+Please note the following: 
+* The translation file has a `key:value` format. When editing, you should only provide translation for the `value` text. 
+For example, given this file snapshot:
+                   ![](https://user-images.githubusercontent.com/15723547/114108095-05f2f380-98db-11eb-86d4-357df4f9f5dc.png)
 
+Here you would only need to translate the lines: "Thank you for taking the time..." and "To get started, ..."
+
+* If the `value` is a list, ensure the order of the translated list exactly matches the original.
+For example:
+![](https://user-images.githubusercontent.com/15723547/114108525-eb6d4a00-98db-11eb-93d1-4e15af7a25a1.png)
+In the translated version, the first item will correspond to "Monday" and the last item will correspond to "Sunday".
+
+* Some of the text that needs to be translated contains **{{ }}**. You shouldn't modify any text between these double brackets. This text will  eventually be replaced with actual values when a participant fills out the survey. For example: 
+![](https://user-images.githubusercontent.com/15723547/114109461-fb862900-98dd-11eb-8d63-8eeccc8e9c34.png)
+In this case, **{{time}}** will be replaced with the end time of the previously selected activity and should appear in your translated version.
 
 
