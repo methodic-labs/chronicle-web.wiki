@@ -3,5 +3,28 @@ This page describes two approaches to updating the Time Use Diary tool to suppor
 ## Approach 1: Editing an existing JSON file
 In this approach, the user is provided with a link to the file that needs editing.
 1. Open the provided url in a browser
-2. On the top toolbar, click on the **Edit** icon. 
+2. On the top toolbar, click on the **Edit** icon to edit file. 
+![edit](https://user-images.githubusercontent.com/15723547/114099311-3e8ad100-98cb-11eb-93cd-455bc204ef6d.png)
+3. Go through the file line by line, replacing the text on the right of double colons with the matching translation.
+4. Once you have finished editing, scroll to the bottom of the page to save changes.
+![commit](https://user-images.githubusercontent.com/15723547/114101277-29637180-98ce-11eb-86b4-a0ad147303d4.png)
+5. Select **create new branch** and enter the name of the branch. For example: `task-add-spanish-translations`
+6. Click on the **Propose changes** button. This will redirect to a page where you can open a pull request.
+![pr](https://user-images.githubusercontent.com/15723547/114102133-7267f580-98cf-11eb-8867-2472be34c2af.png)
+7. Click on the **Create pull request** button.
+
+## Approach 2: Creating a JSON file from scratch.
+In this approach, the user will create a new folder and add a `translation.json` file to the folder. The name of the folder is unique to each language and corresponds to the ISO Language Code. For example, Swedish translations will be put in a folder named **sv**. 
+1. Visit http://www.lingoes.net/en/translator/langcode.htm and look up the code of the language you want to translate.
+2. On Github, navigate to https://github.com/openlattice/chronicle-web/tree/task/develop/src/core/i18n
+3. On the toolbar, click on **Add file** button and select **Create new file** from the drop down list.
+![Add file](https://user-images.githubusercontent.com/15723547/114104716-1489dc80-98d4-11eb-9135-c16e4639893e.png)
+4. In the top input text box, enter the name of the folder followed immediately by a `/` (There should be no space before the `/`). This should create a new folder and reveal an empty text box to the right.
+![](https://user-images.githubusercontent.com/15723547/114105446-6c751300-98d5-11eb-8cdd-19ae3ee2e2c5.png)
+5. Enter `translation.json` in the text box and press Enter key
+6. Copy English translations file to the new page.
+   1. Open https://github.com/openlattice/chronicle-web/blob/task/develop/src/core/i18n/en/translation.json in a new tab
+   2. On the toolbar click on the **Raw** button. ![](https://user-images.githubusercontent.com/15723547/114106569-b3640800-98d7-11eb-9ffd-a1e36df99e4b.png)
+6. 
+
 
