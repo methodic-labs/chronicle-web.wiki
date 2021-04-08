@@ -25,6 +25,11 @@ In this approach, the user will create a new folder and add a `translation.json`
 6. Copy English translations file to the new page.
    1. Open https://github.com/openlattice/chronicle-web/blob/task/develop/src/core/i18n/en/translation.json in a new tab
    2. On the toolbar click on the **Raw** button. ![](https://user-images.githubusercontent.com/15723547/114106569-b3640800-98d7-11eb-9ffd-a1e36df99e4b.png)
-6. 
+   3. Select all the text in the opened page. Right click and select copy. For Mac users, this can be achieved by pressing **command + A **followed by **command + C** on the keyboard. Windows users can press **Ctrl + A** followed by **Ctrl + C**
+
+6. Paste the copied text to the new page edit window.
+7. Follow steps 3 - 7 in the **Approach 1** to provide the correct translations and create a pull request.
+
+
 
 
