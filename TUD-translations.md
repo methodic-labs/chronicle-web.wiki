@@ -28,7 +28,7 @@ In this approach, the user will create a new folder and add a `translation.json`
    3. Select all the text in the opened page. Right click and select copy. For Mac users, this can be achieved by pressing **command + A **followed by **command + C** on the keyboard. Windows users can press **Ctrl + A** followed by **Ctrl + C**
 
 6. Paste the copied text to the new page edit window.
-7. Follow steps 3 - 7 in the **Approach 1** to provide the correct translations and create a pull request.
+7. Follow steps 3 - 7 in **Approach 1** above to provide the correct translations and create a pull request.
 
 
 
