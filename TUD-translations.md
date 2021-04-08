@@ -47,4 +47,8 @@ In the translated version, the first item will correspond to "Monday" and the la
 ![](https://user-images.githubusercontent.com/15723547/114109461-fb862900-98dd-11eb-8d63-8eeccc8e9c34.png)
 In this case, **{{time}}** will be replaced with the end time of the previously selected activity and should appear in your translated version.
 
+* In the event of a nested object, only translate the values that are on the right of the `:`
+Example:
+![](https://user-images.githubusercontent.com/15723547/114109745-8ff08b80-98de-11eb-9359-da2a4cf39f05.png)
+Here you would only need to translate "Attending school/childcare", "Napping/sleeping" etc
 
