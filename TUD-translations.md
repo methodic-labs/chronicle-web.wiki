@@ -24,7 +24,7 @@ In this approach, the user will create a new folder and add a `translation.json`
 ![Add file](https://user-images.githubusercontent.com/15723547/114104716-1489dc80-98d4-11eb-9135-c16e4639893e.png)
 4. In the top input text box, enter the name of the folder followed immediately by a `/` (There should be no space before the `/`). This should create a new folder and reveal an empty text box to the right.
 ![](https://user-images.githubusercontent.com/15723547/114107279-55d0bb00-98d9-11eb-9e51-7c18a1f69ffc.png)
-5. Enter `translation.json` in the text box and press Enter key
+5. Type `translation.json` in the text box and press Enter.
 6. Copy English translations to the new page.
    1. Open https://github.com/openlattice/chronicle-web/blob/task/develop/src/core/i18n/en/translation.json in a new tab
    2. On the toolbar click on the **Raw** button. ![](https://user-images.githubusercontent.com/15723547/114106569-b3640800-98d7-11eb-9ffd-a1e36df99e4b.png)
