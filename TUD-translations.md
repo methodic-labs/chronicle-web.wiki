@@ -14,7 +14,7 @@ In this approach, the user is provided with a link to the file that needs editin
 ![](https://user-images.githubusercontent.com/15723547/114110497-528cfd80-98e0-11eb-80d5-074ebc9f4aa9.png)
 8. Click on the **Create pull request** button.
 
-DONE!!!
+At this point the changes are ready for review by the team.
 
 ## Approach 2: Creating a JSON file from scratch.
 In this approach, the user will create a new folder and add a `translation.json` file to the folder. The name of the folder is unique to each language and corresponds to the ISO Language Code. For example, Swedish translations will be put in a folder named **sv**. 
