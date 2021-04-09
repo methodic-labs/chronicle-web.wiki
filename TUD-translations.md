@@ -11,7 +11,7 @@ In this approach, the user is provided with a link to the file that needs editin
 5. In the text box, type a short description of what you have done. For example: `Added Spanish translations`
 6. Select **create new branch** and enter the name of the branch. For example: `task-add-spanish-translations`
 7. Click on the **Propose changes** button. This will redirect to a page where you can open a pull request.
-![pr](https://user-images.githubusercontent.com/15723547/114102133-7267f580-98cf-11eb-8867-2472be34c2af.png)
+![](https://user-images.githubusercontent.com/15723547/114110497-528cfd80-98e0-11eb-80d5-074ebc9f4aa9.png)
 8. Click on the **Create pull request** button.
 
 DONE!!!
