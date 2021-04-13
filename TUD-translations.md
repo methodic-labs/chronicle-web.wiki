@@ -20,7 +20,7 @@ At this point the changes are ready for review by the team.
 ## Approach 2: Creating a JSON file from scratch.
 In this approach, the user will create a new folder and add a `translation.json` file to the folder. The name of the folder is unique to each language and corresponds to the ISO Language Code. For example, Swedish translations will be put in a folder named **sv**. 
 1. Visit http://www.lingoes.net/en/translator/langcode.htm and look up the code of the language you want to translate.
-2. On Github, navigate to https://github.com/openlattice/chronicle-web/tree/task/develop/src/core/i18n
+2. On Github, navigate to https://github.com/openlattice/chronicle-web/tree/develop/src/core/i18n
 3. On the toolbar, click on **Add file** button and select **Create new file** from the drop down list.
 ![Add file](https://user-images.githubusercontent.com/15723547/114104716-1489dc80-98d4-11eb-9135-c16e4639893e.png)
 4. In the top input text box, enter the name of the folder followed immediately by a `/` (There should be no space before the `/`). This should create a new folder and reveal an empty text box to the right.
